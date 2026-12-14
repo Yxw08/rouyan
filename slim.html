@@ -1,13 +1,13 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
-<head><script>const localImgs={"book": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/book.svg", "2": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/pack-2.webp", "0": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/pack-0.webp", "calc": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/calc.svg", "box": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/box.svg", "1": "https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/pack-1.webp"};</script>
+<head><script>const localImgs={"book": "https://yxw08.github.io/rouyan/book.svg", "2": "https://yxw08.github.io/rouyan/pack-2.webp", "0": "https://yxw08.github.io/rouyan/pack-0.webp", "calc": "https://yxw08.github.io/rouyan/calc.svg", "box": "https://yxw08.github.io/rouyan/box.svg", "1": "https://yxw08.github.io/rouyan/pack-1.webp"};</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2f5ef">
 <meta name="description" content="拍照或输入肉制品配料表，按食品类别核对添加剂用途和国标限量，按份量比较钠摄入，给家人做一张腊味随包卡。">
 <title>「肉」眼看真相 · 肉制品配料查证助手</title>
-<link rel="icon" href="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/mark.svg" type="image/svg+xml">
-<style>@font-face{font-family:RyTitle;src:url(https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/title.woff) format('woff');font-display:swap;font-weight:700}
+<link rel="icon" href="https://yxw08.github.io/rouyan/mark.svg" type="image/svg+xml">
+<style>@font-face{font-family:RyTitle;src:url(https://yxw08.github.io/rouyan/title.woff) format('woff');font-display:swap;font-weight:700}
 :root{--ink:#1f2a24;--text:#3d4a42;--muted:#66736b;--pine:#1f4035;--green:#09664c;--green-deep:#103d31;--mint:#e2ece1;--base:#f2f5ef;--paper:#fbfaf6;--line:#c3cec1;--lime:#d4f5ac;--seal:#c8462e;--white:#fbfaf6;--serif:RyTitle,"Noto Serif CJK SC","Songti SC",STSong,serif;font-size:100%;color:var(--ink);background:var(--base);font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;font-synthesis:weight}
 :root.large{font-size:118%}
 .large .stamp{font-size:.8rem;min-width:60px;min-height:60px}
@@ -570,7 +570,7 @@ mark{display:inline-block;white-space:nowrap;max-width:100%;line-height:1.55}
 </head>
 <body>
 <header class="site"><div class="wrap top">
-<a class="brand" href="#home" aria-label="肉眼看真相首页"><img src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/mark.svg" width="45" height="45" alt="">肉眼看真相</a>
+<a class="brand" href="#home" aria-label="肉眼看真相首页"><img src="https://yxw08.github.io/rouyan/mark.svg" width="45" height="45" alt="">肉眼看真相</a>
 <nav aria-label="主导航" id="nav"></nav>
 <div class="settings">
 <button class="plain font-btn" id="big" aria-pressed="false" title="切换大字版"><span aria-hidden="true">A<span>A</span></span>大字版</button>
@@ -770,7 +770,7 @@ function sources(){
  popup('查证依据',`<p>整理于 2026 年 12 月 13 日。配料查证覆盖 ${categories.length-1} 类肉制品、${db.length} 个常见添加剂名称。请按产品实际分类核对标准和最新公告。</p>${hint('识别只说明文字中出现了什么。要判断某批产品是否符合要求，还需生产记录或检测结果。','shield')}<div class="source-list">${references.map(([title,desc],i)=>`<div>${sourceLine(i)}<small>${desc}</small></div>`).join('')}</div><p class="small">模拟标签只用于科普练习。图鉴的分类查询链接由食品伙伴网提供，标准原文优先。打开外部来源需要联网。</p><div class="actions">${button('feedback','整理纠错意见','pen','btn outline')}${button('about','关于项目','info','btn outline')}</div>`,'wide');
 }
 function about(){
- popup('肉眼看真相',`<img class="about-photo" alt="学生和家人一起填写腊味卡的情境插画" src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/story-1.webp"><h3>从校园货架到川渝家庭</h3><p>江南大学加工肉制品科学认知与安全消费科普项目。</p><p><b>在校园超市</b>，拍照识别背标，选产品类别查国标，再用实际份量比钠。配料表再长，也算不出你吃进去多少钠。</p><p><b>在西南社区</b>，请家里人用熟悉的方言讲腊味的做法，志愿者代填大字卡，让收件人复述怎么保存和食用。</p><p><b>验证有没有学会</b>，入场、离场、第七天各用不同题目测一次。平时有没有翻标签，是自述，和成绩分开记。活动还是试点设计，配图为示意。</p>${hint('图片识别和计算在设备上完成。仅手动保存的文字记录和字号偏好保留在本浏览器。','lock')}<div class="actions">${button('sources','查证依据','book','btn outline')}${button('showQuiz','体验自测','learn')}</div>`);
+ popup('肉眼看真相',`<img class="about-photo" alt="学生和家人一起填写腊味卡的情境插画" src="https://yxw08.github.io/rouyan/story-1.webp"><h3>从校园货架到川渝家庭</h3><p>江南大学加工肉制品科学认知与安全消费科普项目。</p><p><b>在校园超市</b>，拍照识别背标，选产品类别查国标，再用实际份量比钠。配料表再长，也算不出你吃进去多少钠。</p><p><b>在西南社区</b>，请家里人用熟悉的方言讲腊味的做法，志愿者代填大字卡，让收件人复述怎么保存和食用。</p><p><b>验证有没有学会</b>，入场、离场、第七天各用不同题目测一次。平时有没有翻标签，是自述，和成绩分开记。活动还是试点设计，配图为示意。</p>${hint('图片识别和计算在设备上完成。仅手动保存的文字记录和字号偏好保留在本浏览器。','lock')}<div class="actions">${button('sources','查证依据','book','btn outline')}${button('showQuiz','体验自测','learn')}</div>`);
 }
 acts.feedback=()=>popup('整理纠错意见',`<label class="field">有疑问的配料、食品类别或条款<textarea id="issue" maxlength="500" placeholder="写下原文、问题和可核对的来源，不填个人资料。"></textarea></label><p class="small">复制后可交给现场科普志愿者核对，网页不会上传内容。</p>${button('copyIssue','复制意见','copy')}`);
 acts.copyIssue=()=>$('#issue').value.trim()?copyText('肉眼看真相 · 纠错意见\n'+$('#issue').value):toast('请先写下需要核对的内容');
@@ -793,7 +793,7 @@ function home(){
  <form autocomplete="off" id="searchForm" class="search"><label for="query" class="visually-hidden">添加剂名称或配料表</label><button class="glass" type="submit" aria-label="查询">${ic('search',23)}</button><input id="query" enterkeyhint="search" maxlength="2000" placeholder="输入添加剂名称或粘贴配料表" value="${esc(navQuery)}"><button id="queryAction" type="button" data-act="scan">${ic('camera',21)}拍照识别</button></form>
  <div class="examples"><span>试试示例</span>${samples.slice(0,3).map((v,i)=>`<button data-act="example" data-id="${i}">${v.name}</button>`).join('')}</div>
  </div>
- <div class="hero-specimen" aria-hidden="true"><img src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/cover.webp" alt=""></div>
+ <div class="hero-specimen" aria-hidden="true"><img src="https://yxw08.github.io/rouyan/cover.webp" alt=""></div>
  <span class="stamp hero-stamp" aria-hidden="true">已检</span></section>
  <section class="shelf"><div class="section-title"><h2>常用工具</h2>${button('manual','手动录入','pen','plain add-text')}</div>
  <div class="tool-list">${toolsList.map(([id,title,desc,pic])=>`<a href="#${id}" class="tool ${pic}"><div><strong>${title}</strong><span>${desc}</span></div><img class="object" src="${localImgs[pic]}" alt=""></a>`).join('')}</div></section>
@@ -928,7 +928,7 @@ let family=familyFields.map(()=>'');
 const caution='生熟分开，需熟制的要彻底做熟。若有霉变、异味或储运安全无法确认，不要冒险试吃。';
 const unknown=t=>!String(t).trim()||/不清楚|不知道|不详|未知|待核实|不确定/.test(t);
 function familyPage(){
- return page(heading('腊味随包卡','把家里的做法记清楚，寄出和收到时一起核对。','home',button('familyGuide','安全提示','shield','btn outline'))+`<div class="split family"><div class="stack"><div class="panel photo-card"><img src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/food-1.webp" alt="用纸箱装好的家乡腊肠"><div><h2>这串蒸过没？</h2><p>做好后怎么存的，路上呢？</p>${button('askFamily','复制要问家人的话','copy','btn outline')}</div></div>
+ return page(heading('腊味随包卡','把家里的做法记清楚，寄出和收到时一起核对。','home',button('familyGuide','安全提示','shield','btn outline'))+`<div class="split family"><div class="stack"><div class="panel photo-card"><img src="https://yxw08.github.io/rouyan/food-1.webp" alt="用纸箱装好的家乡腊肠"><div><h2>这串蒸过没？</h2><p>做好后怎么存的，路上呢？</p>${button('askFamily','复制要问家人的话','copy','btn outline')}</div></div>
  ${hint(caution,'shield')}</div><form class="panel familyForm"><div class="line"><h2>和家人一起填</h2>${button('resetFamily','清空','reset','plain')}</div><p class="small">不确定就留空，卡上会标“待核实”。不用填写姓名或地址。</p>
  <div class="pair fields">${familyFields.map(([k,q],i)=>`<label class="field">${k}${i===3?`<select data-fam="3">${['','生的，需熟制','已熟制'].map(t=>`<option ${family[i]===t?'selected':''} value="${t}">${t||'不清楚'}</option>`).join('')}</select>`:`<input type="${i===1?'date':'text'}" ${i===1?'max="'+localDate()+'"':''} maxlength="32" data-fam="${i}" placeholder="${q}" value="${esc(family[i])}">`}</label>`).join('')}</div>
  <div class="actions"><button class="btn" type="submit">生成大字随包卡</button>${button('saveFamily','保存记录','save','btn outline')}</div></form></div>${footer()}`)
@@ -962,12 +962,12 @@ function classroomBlocks(){
  return `<div class="classroom">
  <article class="spotlight"><div class="spot-copy"><h3>三根香肠，两次选择</h3><p>只看包装和留言，哪根更安全？</p><div class="line">${button('startGame','开始挑战','play')}<small>${ic('clock',15)} 约 3 分钟</small></div></div><div class="pack-scene" aria-hidden="true">${[0,1,2].map(pack).join('')}</div></article>
  <div class="articles">
- <button data-go="case"><img alt="" src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/food-0.webp"><span><b>48 小于 150，为什么还超标？</b><small>四川抽检案例</small></span>${ic('chevron',18)}</button>
- <button data-go="zero"><img alt="" src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/story-0.webp"><span><b>“零添加防腐剂”就更健康吗？</b><small>校园选购指南</small></span>${ic('chevron',18)}</button>
+ <button data-go="case"><img alt="" src="https://yxw08.github.io/rouyan/food-0.webp"><span><b>48 小于 150，为什么还超标？</b><small>四川抽检案例</small></span>${ic('chevron',18)}</button>
+ <button data-go="zero"><img alt="" src="https://yxw08.github.io/rouyan/story-0.webp"><span><b>“零添加防腐剂”就更健康吗？</b><small>校园选购指南</small></span>${ic('chevron',18)}</button>
  </div></div>`
 }
 function learnPage(){
- return page(heading('科普课堂','从一张配料表，练到下一次自己选。','home',button('printLabels','下载三款体验标签','download','btn outline'))+classroomBlocks()+`<section class="shelf"><div class="section-title"><h2>家庭腊味</h2></div><div class="community"><img src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/story-1.webp" alt="和长辈一起填腊味卡的情境插画"><div><h3>家里寄的香肠没有背标，怎么问？</h3><p>请家里人用熟悉的话说说这串腊肠怎么做、怎么存、路上放多久。再把处理办法复述一遍。</p><div class="actions">${button('familyGuide','查看安全提示','shield','btn outline')}<a class="btn" href="#family">填写随包卡</a></div></div></div></section>
+ return page(heading('科普课堂','从一张配料表，练到下一次自己选。','home',button('printLabels','下载三款体验标签','download','btn outline'))+classroomBlocks()+`<section class="shelf"><div class="section-title"><h2>家庭腊味</h2></div><div class="community"><img src="https://yxw08.github.io/rouyan/story-1.webp" alt="和长辈一起填腊味卡的情境插画"><div><h3>家里寄的香肠没有背标，怎么问？</h3><p>请家里人用熟悉的话说说这串腊肠怎么做、怎么存、路上放多久。再把处理办法复述一遍。</p><div class="actions">${button('familyGuide','查看安全提示','shield','btn outline')}<a class="btn" href="#family">填写随包卡</a></div></div></div></section>
  <section class="shelf"><div class="section-title"><h2>独立自测</h2>${button('method','使用说明','info','plain')}</div><div class="stages">${exercises.map((e,i)=>`<button data-act="tryQuiz" data-id="${i}"><span><b>${e.name}</b><small>${i===2?'换一组真实检测数据':'模拟标签'+(i?'乙':'甲')}，3 道题</small></span>${ic('chevron')}</button>`).join('')}</div></section>${footer()}`);
 }
 acts.method=()=>popup('怎样开展一次试读？',`<p>参加者独立做入场题，体验配料查证、比钠和随包卡，再做离场题。可让一半人先做乙卷。第七天回来换题，保持同样的计算条件。</p><p>每题 1 分。第二题要同时算对两份钠并选对结论。同一批人各题答对的比例放在一起比，没做完的人数单列。最后一次买香肠有没有翻标签，是自述，和得分分开记。</p>${hint('成绩只在手动保存后留在本机。没有收集后台数据，也没有预设活动成效。','lock')}`);
@@ -983,7 +983,7 @@ acts.judge=b=>{
  <p>成品的 48 mg/kg 超过残留限量，这一批的该项目不合格。不能根据成品残留倒推出最初加了多少。</p></div>`;if($('#nextLesson'))$('#nextLesson').disabled=false;
 };
 function casePage(){return page(heading('读懂一次真实抽检','','learn')+caseTask()+`<div class="actions center">${button('example','查看川味腊肠示例','search','btn exampleA')}</div>`,'narrow')}
-function zeroPage(){return page(heading('“零添加防腐剂”就更健康吗？','','learn')+`<div class="panel story"><img src="https://rouyan-1515545186.cos-website.ap-guangzhou.myqcloud.com/story-0.webp" alt="校园选购情境示意"><div><h2>翻到背面，先找“钠”</h2><p>这句宣传语没有说钠、脂肪含量，也没有说你吃多少。配料表短，可能仍有食盐、酱油等钠来源。</p><p>复合配料已有相应国家、行业或地方标准，且加入量小于食品总量的 25% 时，可不展开其原始配料。其中的食品添加剂还要结合带入原则、在成品中是否起工艺作用等条件判断。</p><p>同样吃 50 克，模拟 A 含 450 毫克钠，B 含 800 毫克。只把 B 减半，结果就会变。</p>${sourceLine(5,'GB 7718—2011 第 4.1.3 条')}<p>新规预告：GB 7718—2025 将于 2027 年 3 月 16 日实施。“无”“不含”及其同义语（如“零添加防腐剂”）只可用于终产品中含量为 0 的配料或成分，食品添加剂不适用；特别强调配料“含量较低或无”还要同时标示含量。</p>${sourceLine(10)}<div class="actions">${button('classSalt','自己改改份量','calc')}</div></div></div>`)}
+function zeroPage(){return page(heading('“零添加防腐剂”就更健康吗？','','learn')+`<div class="panel story"><img src="https://yxw08.github.io/rouyan/story-0.webp" alt="校园选购情境示意"><div><h2>翻到背面，先找“钠”</h2><p>这句宣传语没有说钠、脂肪含量，也没有说你吃多少。配料表短，可能仍有食盐、酱油等钠来源。</p><p>复合配料已有相应国家、行业或地方标准，且加入量小于食品总量的 25% 时，可不展开其原始配料。其中的食品添加剂还要结合带入原则、在成品中是否起工艺作用等条件判断。</p><p>同样吃 50 克，模拟 A 含 450 毫克钠，B 含 800 毫克。只把 B 减半，结果就会变。</p>${sourceLine(5,'GB 7718—2011 第 4.1.3 条')}<p>新规预告：GB 7718—2025 将于 2027 年 3 月 16 日实施。“无”“不含”及其同义语（如“零添加防腐剂”）只可用于终产品中含量为 0 的配料或成分，食品添加剂不适用；特别强调配料“含量较低或无”还要同时标示含量。</p>${sourceLine(10)}<div class="actions">${button('classSalt','自己改改份量','calc')}</div></div></div>`)}
 acts.classSalt=()=>{saltOrigin='home';salt=initialSalt();nav('sodium')};
 let game={i:0,first:null,second:null,reason:'',g:50,done:false};
 acts.startGame=()=>{game={i:0,first:null,second:null,reason:'',g:50,done:false};nav('game')};
